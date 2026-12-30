@@ -1,0 +1,11 @@
+# personal data and rendered videos stay on your machine
+data/
+out/
+wrapped.config.json
+claude-code-wrapped/
+
+node_modules/
+.DS_Store
+.levis-tmp/
+.claude/
+CLAUDE.md

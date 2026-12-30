@@ -1,0 +1,12 @@
+{
+  "name": "claude-code-wrapped",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Your year with Claude Code as a 3D video, rendered locally",
+  "type": "module",
+  "bin": { "claude-code-wrapped": "wrapped.mjs" },
+  "scripts": { "start": "node wrapped.mjs", "demo": "node wrapped.mjs --demo", "test": "node --test", "preview": "node wrapped.mjs --demo --preview" },
+  "engines": { "node": ">=22" },
+  "repository": "github:Levisek/claude-code-wrapped",
+  "license": "MIT"
+}
